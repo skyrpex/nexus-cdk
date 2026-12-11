@@ -9,10 +9,10 @@
 		"synth": "bunx --bun nexus-cdk synth src/infra.ts"
 	},
 	"dependencies": {
-		"@aws-sdk/client-dynamodb": "^3.1186.0",
+		"@aws-sdk/client-dynamodb": "^3.1187.0",
 		"@dotenvx/dotenvx": "^2.38.2",
 		"@nexus-sdk/client-api": "workspace:^",
-		"@tanstack/react-query": "^5.108.6",
+		"@tanstack/react-query": "^5.108.7",
 		"aws-cdk-lib": "^2.278.0",
 		"constructs": "^10.8.1",
 		"nexus-cdk": "workspace:^",
