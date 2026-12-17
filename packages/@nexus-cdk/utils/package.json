@@ -7,8 +7,8 @@
 		"types": "./src/index.ts"
 	},
 	"dependencies": {
-		"@hono/node-server": "^2.1.11",
-		"hono": "^5.0.2"
+		"@hono/node-server": "^2.1.12",
+		"hono": "^5.0.3"
 	},
 	"devDependencies": {
 		"@types/bun": "^1.4.5",
