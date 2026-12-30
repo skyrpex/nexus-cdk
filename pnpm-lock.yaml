@@ -20,8 +20,8 @@ importers:
         specifier: ^10.0.1
         version: 10.0.1(eslint@10.17.0)
       '@tanstack/eslint-plugin-query':
-        specifier: ^5.108.10
-        version: 5.108.10(eslint@10.17.0)(typescript@7.1.2)
+        specifier: ^5.109.0
+        version: 5.109.0(eslint@10.17.0)(typescript@7.1.2)
       '@types/node':
         specifier: ^26.6.12
         version: 26.6.12
@@ -911,8 +911,8 @@ packages:
   '@standard-schema/spec@1.1.0':
     resolution: {integrity: sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==}
 
-  '@tanstack/eslint-plugin-query@5.108.10':
-    resolution: {integrity: sha512-cmBc5Bi5Urqc7WQE84+b7o8X3McDrp9JesDZ8nxRJ9+B00Pl9/lSNUHBwQci4y8iIZMe42WM+9tllGt3BI2/Qg==}
+  '@tanstack/eslint-plugin-query@5.109.0':
+    resolution: {integrity: sha512-c5xwqw030DnzPriqRq2vhmbPvYpKhXJTqhwaxKIRAT2IfxGQnec2QtOUbXLVu/7Iat76nBrLPgCHfATuw943aA==}
     peerDependencies:
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
       typescript: ^5.6.0 || ^6.0.0 || ^7.0.0
@@ -3202,7 +3202,7 @@ snapshots:
 
   '@standard-schema/spec@1.1.0': {}
 
-  '@tanstack/eslint-plugin-query@5.108.10(eslint@10.17.0)(typescript@7.1.2)':
+  '@tanstack/eslint-plugin-query@5.109.0(eslint@10.17.0)(typescript@7.1.2)':
     dependencies:
       '@typescript-eslint/utils': 8.77.0(eslint@10.17.0)(typescript@7.1.2)
       eslint: 10.17.0
