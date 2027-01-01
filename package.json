@@ -16,7 +16,7 @@
 		"eslint-plugin-perfectionist": "^5.14.0",
 		"globals": "^17.15.1",
 		"prettier": "^3.10.3",
-		"turbo": "^2.11.17",
+		"turbo": "^2.11.18",
 		"typescript": "^7.1.2",
 		"typescript-eslint": "^8.79.0"
 	},
